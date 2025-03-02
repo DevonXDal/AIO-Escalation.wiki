@@ -1,0 +1,1 @@
+Using an open-source model or a set of scripts by another modder. Identify them on this wiki page so they receive credit where its due. Also put a link to the source.
